@@ -1,9 +1,7 @@
 # 🏦 Digital Personal Loan Application & Processing System (BFSI — Business Analyst Portfolio)
 
-![Domain](https://shields.io)
-![Role](https://shields.io)
-![Methodology](https://shields.io)
-![Status](https://shields.io)
+> **Domain:** `BFSI | Retail Lending` &nbsp;•&nbsp; **Role:** `Business Analyst` &nbsp;•&nbsp; **Methodology:** `Hybrid (Waterfall + Agile)` &nbsp;•&nbsp; **Status:** `UAT & RTM Complete`
+
 
 ## 📌 Project Overview
 **Client / Organization:** Wealth & Premier Banking  
