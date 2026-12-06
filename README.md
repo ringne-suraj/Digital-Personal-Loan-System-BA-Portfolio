@@ -53,5 +53,5 @@ This end-to-end **Business Analysis portfolio project** defines the transformati
 ## 📬 Connect With Me
 * **Name:** Suraj Ringne  
 * **Background:** BBA Graduate | MBA (Finance) Candidate | CPBFI Certified (Bajaj Finserv)  
-* **LinkedIn:** [www.linkedin.com/in/suraj-ringne]  
-* **Email:** [surajdagdubaringne@gmail.com]
+* **LinkedIn:** www.linkedin.com/in/suraj-ringne  
+* **Email:** surajdagdubaringne@gmail.com
